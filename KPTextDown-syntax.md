@@ -13,6 +13,7 @@ For each style, you have 3 sizes:
 - * defines an unordered list. The more spaces you put before, the greater the level of the list.
 - x. defines an ordered list with 'x' as a bulltet (“1”, “2”, “a”, “b”). The more spaces you put before, the greater the level of the list.
 - > defines a quote.
+- [myStyle]...[/myStyle] will apply the style _myStyle_ to the text between.
 
 ### Embedment
 - Pictures can be embeded with !\[alternative text](/path/to/file.jpg)!
